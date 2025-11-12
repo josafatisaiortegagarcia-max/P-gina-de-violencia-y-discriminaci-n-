@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Más Violencia - Espacio de Resiliencia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(120deg, #c7d2fe, #f5d0fe, #e9d5ff);
+      background-size: 300% 300%;
+      animation: fondo 10s ease infinite;
+    }
+    @keyframes fondo {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- Encabezado -->
+  <header class="bg-purple-700 text-white py-8 text-center shadow-lg">
+    <h1 class="text-4xl font-bold">💜 No Más Violencia</h1>
+    <p class="text-purple-200 text-lg mt-2">Conoce, comprende y actúa. La empatía y el respeto transforman vidas.</p>
+  </header>
+
+  <!-- Sección: Tipos de violencia -->
+  <section class="max-w-4xl mx-auto mt-10 bg-white/90 p-8 rounded-2xl shadow-lg">
+    <h2 class="text-3xl font-bold text-purple-700 mb-4 text-center">Tipos de Violencia</h2>
+    <p class="text-gray-700 mb-6 text-justify">
+      La violencia puede presentarse de muchas formas, algunas visibles y otras silenciosas. 
+      Reconocerlas es el primer paso para erradicarlas. Cada tipo de violencia deja huellas, 
+      pero también existen caminos para sanar y construir entornos más justos y empáticos.
+    </p>
+
+    <ul class="space-y-3 text-gray-800">
+      <li><strong>🧠 Psicológica:</strong> Manipulación, humillaciones o amenazas que afectan la autoestima y estabilidad emocional.</li>
+      <li><strong>👊 Física:</strong> Golpes, empujones o cualquier daño corporal causado a otra persona.</li>
+      <li><strong>💬 Verbal:</strong> Insultos, burlas o comentarios ofensivos que degradan o desvalorizan.</li>
+      <li><strong>💔 Sexual:</strong> Cualquier acto sexual sin consentimiento o mediante presión o intimidación.</li>
+      <li><strong>💸 Económica:</strong> Control del dinero, recursos o patrimonio de una persona para limitar su libertad.</li>
+      <li><strong>⚖️ Institucional:</strong> Cuando las autoridades no protegen los derechos o generan desigualdad en su trato.</li>
+      <li><strong>🏫 Escolar:</strong> Bullying, exclusión o maltrato dentro del entorno educativo.</li>
+      <li><strong>💻 Digital:</strong> Hostigamiento, amenazas o difusión no consentida en redes sociales.</li>
+      <li><strong>🚫 Discriminación:</strong> Rechazo o maltrato por motivos de género, raza, religión, orientación, discapacidad o apariencia.</li>
+    </ul>
+  </section>
+
+  <!-- Sección: Ciclo de la violencia -->
+  <section class="max-w-4xl mx-auto mt-10 bg-purple-50 p-8 rounded-2xl shadow-lg">
+    <h2 class="text-3xl font-bold text-purple-700 mb-4 text-center">Ciclo de la Violencia</h2>
+    <p class="text-gray-700 mb-6 text-justify">
+      El ciclo de la violencia suele repetirse hasta que alguien decide romperlo. Conocerlo nos permite identificar señales y pedir ayuda a tiempo.
+    </p>
+
+    <ol class="list-decimal list-inside space-y-2 text-gray-800">
+      <li><strong>1. Tensión:</strong> Aumentan los conflictos y el miedo.</li>
+      <li><strong>2. Explosión:</strong> Se presenta la agresión o maltrato.</li>
+      <li><strong>3. Arrepentimiento:</strong> El agresor promete cambiar.</li>
+      <li><strong>4. Luna de miel:</strong> Momentos de calma que ocultan el reinicio del ciclo.</li>
+    </ol>
+  </section>
+
+  <!-- Sección: Técnicas y estrategias resilientes -->
+  <section class="max-w-4xl mx-auto mt-10 bg-white/90 p-8 rounded-2xl shadow-lg">
+    <h2 class="text-3xl font-bold text-purple-700 mb-4 text-center">Técnicas y Estrategias de Resiliencia (20+)</h2>
+    <p class="text-gray-700 mb-6 text-justify">
+      La resiliencia es la capacidad de sanar, aprender y salir fortalecido tras las dificultades. 
+      Estas estrategias pueden ayudarte a recuperar el equilibrio y bienestar:
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-gray-800">
+      <ul class="list-disc list-inside space-y-1">
+        <li>Practicar la autocompasión</li>
+        <li>Reconocer tus emociones</li>
+        <li>Buscar apoyo profesional</li>
+        <li>Hablar con alguien de confianza</li>
+        <li>Ejercitar la gratitud</li>
+        <li>Escribir tus pensamientos</li>
+        <li>Meditar o respirar conscientemente</li>
+        <li>Participar en grupos de apoyo</li>
+        <li>Defender tus límites personales</li>
+        <li>Descansar adecuadamente</li>
+      </ul>
+      <ul class="list-disc list-inside space-y-1">
+        <li>Establecer metas pequeñas</li>
+        <li>Evitar la autocrítica constante</li>
+        <li>Escuchar música relajante</li>
+        <li>Salir a caminar o conectar con la naturaleza</li>
+        <li>Recordar tus logros</li>
+        <li>Reducir el uso de redes tóxicas</li>
+        <li>Ayudar a otros</li>
+        <li>Tomar terapia psicológica</li>
+        <li>Leer sobre crecimiento personal</li>
+        <li>Creer en tu propio valor</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Sección: Derechos humanos -->
+  <section class="max-w-4xl mx-auto mt-10 bg-purple-100 p-8 rounded-2xl shadow-lg">
+    <h2 class="text-3xl font-bold text-purple-700 mb-4 text-center">Derechos Humanos Fundamentales</h2>
+    <p class="text-gray-700 text-justify">
+      Toda persona tiene derecho a vivir libre de violencia, discriminación y miedo. 
+      Los derechos humanos nos protegen por igual, sin importar quiénes somos o de dónde venimos.
+    </p>
+    <ul class="list-disc list-inside space-y-2 mt-4 text-gray-800">
+      <li>Derecho a la vida, libertad y seguridad.</li>
+      <li>Derecho a la igualdad y no discriminación.</li>
+      <li>Derecho a la educación y al desarrollo personal.</li>
+      <li>Derecho a la salud física y mental.</li>
+      <li>Derecho a expresar opiniones sin miedo.</li>
+      <li>Derecho a la protección contra cualquier forma de abuso.</li>
+    </ul>
+  </section>
+
+  <!-- Buzón de apoyo -->
+  <section id="buzon" class="max-w-4xl mx-auto mt-10 bg-white/90 p-8 rounded-2xl shadow-lg">
+    <h2 class="text-3xl font-bold text-purple-700 mb-4 text-center">💌 Buzón de Apoyo y Escucha</h2>
+    <p class="text-center mb-6 text-gray-700">
+      Este espacio es confidencial. Si quieres compartir tu historia o pedir ayuda, puedes hacerlo aquí.  
+      Nadie merece sufrir en silencio.
+    </p>
+
+    <form id="buzonForm" class="space-y-4" action="https://formspree.io/f/xwkgbkdp" method="POST">
+      <div>
+        <label class="block font-semibold text-purple-800">Nombre (opcional):</label>
+        <input type="text" name="nombre" placeholder="Tu nombre o apodo" class="w-full mt-1 p-2 rounded border border-gray-300 focus:ring focus:ring-purple-300">
+      </div>
+
+      <div>
+        <label class="block font-semibold text-purple-800">Correo electrónico (opcional):</label>
+        <input type="email" name="correo" placeholder="ejemplo@correo.com" class="w-full mt-1 p-2 rounded border border-gray-300 focus:ring focus:ring-purple-300">
+      </div>
+
+      <div>
+        <label class="block font-semibold text-purple-800">Tu mensaje o situación:</label>
+        <textarea name="mensaje" rows="5" required placeholder="Cuéntanos lo que te preocupa..." class="w-full mt-1 p-2 rounded border border-gray-300 focus:ring focus:ring-purple-300"></textarea>
+      </div>
+
+      <button type="submit" class="bg-purple-700 hover:bg-purple-800 text-white font-semibold px-6 py-2 rounded-xl transition">
+        Enviar mensaje
+      </button>
+    </form>
+
+    <p id="mensajeExito" class="hidden mt-4 text-green-600 font-semibold text-center">
+      ✅ Gracias por confiar. Tu mensaje se ha enviado con éxito.
+    </p>
+  </section>
+
+  <!-- Números de ayuda -->
+  <section class="max-w-4xl mx-auto mt-10 mb-10 bg-purple-50 p-8 rounded-2xl shadow">
+    <h2 class="text-3xl font-bold text-purple-700 mb-3 text-center">📞 Números de Ayuda en México</h2>
+    <ul class="space-y-3 text-gray-700 text-lg">
+      <li><strong>🌸 Línea Nacional contra la Violencia Familiar:</strong> <a href="tel:8001084033" class="text-purple-700 underline">800 108 4033</a></li>
+      <li><strong>🚨 Emergencias:</strong> <a href="tel:911" class="text-purple-700 underline">911</a></li>
+      <li><strong>💜 Línea de la Vida (crisis emocional, adicciones):</strong> <a href="tel:8009112000" class="text-purple-700 underline">800 911 2000</a></li>
+      <li><strong>👩‍⚖️ CNDH:</strong> <a href="tel:5556818125" class="text-purple-700 underline">(55) 5681 8125</a></li>
+      <li><strong>🧠 SAPTEL (psicólogos 24h):</strong> <a href="tel:8004727835" class="text-purple-700 underline">800 472 7835</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-purple-800 text-white text-center py-4 text-sm">
+    © 2025 Espacio de Resiliencia y Derechos Humanos 💜 Construyamos paz juntos.
+  </footer>
+
+  <script>
+    const form = document.getElementById('buzonForm');
+    const mensajeExito = document.getElementById('mensajeExito');
+    form.addEventListener('submit', function() {
+      setTimeout(() => {
+        mensajeExito.classList.remove('hidden');
+        form.reset();
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
